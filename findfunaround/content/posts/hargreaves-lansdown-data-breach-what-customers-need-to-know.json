@@ -1,0 +1,22 @@
+{
+  "title": "Hargreaves Lansdown Data Breach: What Customers Need to Know",
+  "slug": "hargreaves-lansdown-data-breach-what-customers-need-to-know",
+  "date": "2026-12-10T22:03:22.468Z",
+  "category": "technology",
+  "excerpt": "Hargreaves Lansdown says money is safe after a hack exposed NI numbers and account details, prompting free credit monitoring for affected clients.",
+  "body": "## A Major UK Investment Platform Hit by a Hack\nHargreaves Lansdown, the UK's biggest direct‑to‑consumer investment service used by over two million people, announced that an unauthorised third party accessed client data. The breach included National Insurance numbers, names, dates of birth and even account balances. While the firm assured that money, investments and passwords remained untouched, the exposure of personal identifiers has raised alarm among customers and experts.\n\n## How the Incident Unfolded and What’s Being Done\nThe company said the intrusion has been contained, resolved and there is no ongoing unauthorised access. Authorities have been notified, and affected clients are receiving direct communications with guidance. An email shared with the BBC warned customers to ignore any unexpected requests for login details or money transfers, emphasizing that Hargreaves Lansdown would never ask for such information.\n\nTo help protect those impacted, the firm is offering free access to an online credit and identity‑monitoring service. The Information Commissioner’s Office confirmed it received a breach report and urged customers to follow Hargreaves Lansdown’s advice. Industry voices, like Sam Richardson of Which? Money and NordVPN’s CTO Marijus Briedis, highlighted the seriousness of losing immutable data such as NI numbers and birth dates, noting that criminals can exploit this information for years.\n\n## Wider Context: Cyber‑Security Challenges Across the UK\nThe breach comes amid a broader push by the UK government to strengthen cyber‑crime defenses. Security Minister Dan Jarvis announced new powers for police and courts to block suspects from certain online activities, citing recent attacks on major brands and the Department for Work and Pensions’ own cyber‑incident in November. These developments underscore the shared responsibility of businesses, regulators and individuals in tackling the growing threat of digital attacks.\n\nFor Hargreaves Lansdown customers, the key takeaway is vigilance: monitor communications, use the provided identity‑watch service, and stay informed about any further updates from the firm.\n\n(Source: BBC News)",
+  "image": {
+    "url": "/images/hargreaves-lansdown-data-breach-what-customers-need-to-know.jpg",
+    "alt": "investment platform breach",
+    "credit": "Three-shots",
+    "creditUrl": "https://pixabay.com/photos/ocean-blue-whale-sea-wave-whale-2051760/",
+    "source": "Pixabay"
+  },
+  "video": null,
+  "sources": [
+    {
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
