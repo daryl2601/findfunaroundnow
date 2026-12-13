@@ -1,0 +1,22 @@
+{
+  "title": "Gravity Linux Hits M4 Macs with Vulkan 1.4 – Alpha Release Brings Gaming and Desktop Options",
+  "slug": "gravity-linux-hits-m4-macs-with-vulkan-1-4-alpha-release-brings-gaming",
+  "date": "2026-12-13T20:59:42.934Z",
+  "category": "technology",
+  "excerpt": "Gravity Linux launches an alpha for M4 Macs, adding Vulkan 1.4 support, multiple desktops, and early gaming performance.",
+  "body": "The open‑source team behind Gravity Linux announced an exciting milestone on December 13, 2026: an alpha version of their Linux distribution now runs on all M4‑class Macs and the new MacBook Neo. The release, detailed in a post on the Gravity Linux blog, brings full Vulkan 1.4 support, a rewritten GPU driver, and the choice of three desktop environments – KDE, GNOME, and Sway.\n\n## Gaming on Apple Silicon\n\nOne of the headline features is the ability to play modern AAA titles at playable frame rates. In internal tests, games like *Elden Ring* hit 40‑45 fps at 1080p on an M4 Mac mini, while the modest 8 GB MacBook Neo can run lighter titles such as *Skyrim*. Users can install Steam with a simple `dnf install steam` command after updating their system. The team notes that running Windows x86 games still requires translation layers, which add overhead, but Apple’s fast silicon and extensive driver profiling have helped mitigate the impact.\n\n## What Works and What Doesn’t\n\nThe alpha is functional on devices owned by the core team, with display output and Thunderbolt support confirmed. However, several components remain limited: fingerprint readers are non‑functional, Wi‑Fi on the Neo can be flaky on the 6 GHz band, and webcam quality is noisy. Thunderbolt 4 features like USB and PCIe tunneling only work on base‑model M4 Macs, though basic display output works across the board. HDR rendering can be unreliable, and power consumption is currently higher than macOS. Devices not directly tested are gated behind a developer‑mode toggle until community feedback clears them.\n\n## Looking Ahead to M5\n\nWhile the M4 release is now available, the team is also making headway on the upcoming M5 generation. Full Vulkan 1.4 support with ray tracing and mesh shading is ready, but lack of physical M5 hardware stalls an official release. An alpha for the 13‑inch M5 MacBook Air is expected shortly after macOS 27.3 ships, possibly within a week.\n\nThe Gravity Linux team emphasizes that the installer has been rebuilt in Swift, offering both GUI and TUI options, improved error handling, and a more reliable installation experience. Audio also gets a boost with the new beatdropd userspace daemon, which the developers claim delivers the best sound stack on any Linux laptop.\n\nFor anyone eager to experiment with Linux on Apple Silicon, the Gravity Linux blog provides the one‑line installer command: `curl -fsSL https://install.gravitylinux.org | sh`. As the project continues to expand its hardware support, early adopters can look forward to a growing ecosystem of games and desktop experiences on Macs that were once thought to be Linux‑incompatible.",
+  "image": {
+    "url": "/images/gravity-linux-hits-m4-macs-with-vulkan-1-4-alpha-release-brings-gaming.jpg",
+    "alt": "Apple Silicon laptop Linux",
+    "credit": "Pexels",
+    "creditUrl": "https://pixabay.com/photos/apple-smartphone-desk-laptop-1282241/",
+    "source": "Pixabay"
+  },
+  "video": null,
+  "sources": [
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/"
+    }
+  ]
+}
