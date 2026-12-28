@@ -1,0 +1,22 @@
+{
+  "title": "AI Steps Into India’s Courtrooms to Tackle 50‑Million‑Case Backlog",
+  "slug": "ai-steps-into-india-s-courtrooms-to-tackle-50-million-case-backlog",
+  "date": "2026-12-28T15:44:20.390Z",
+  "category": "technology",
+  "excerpt": "Start‑ups like Adalat AI are using AI to digitise filings and speed up hearings in India’s overburdened courts.",
+  "body": "India’s courts are drowning in paperwork. With more than 50 million cases pending, analysts estimate it would take human judges about 300 years to clear the backlog at the current pace. The delays have real human costs – over three‑quarters of prisoners are still awaiting trial, meaning many are incarcerated without a conviction.\n\nThe crisis stems from a chronic shortage of judges, endless adjournments and outdated administrative processes. While hiring more judges is a long‑term solution, a handful of tech ventures are trying to bring immediate relief by automating the mountain of clerical work that slows the system.\n\n## Adalat AI’s “Justice Stack”\n\nBacked by Oxford and MIT, lawyer Utkarsh Saxena and data scientist Arghya Bhattacharya launched Adalat AI in 2023. Their platform, whose name means “court” in Hindi, builds an end‑to‑end tech stack that transcribes hearings, digitises records and creates paper‑less filing workflows. Within three years, the tool has been adopted in roughly one‑quarter of India’s courts – about 6,500 courtrooms across 12 states.\n\nSaxena says the old system forced lawyers to spend more time hunting for documents, typing depositions and navigating a clunky filing process than actually arguing cases. By introducing AI‑powered speech‑to‑text, WhatsApp chatbots for litigants and electronic petition filing, Adalat AI has reportedly boosted the number of witness statements written per day from two to four‑to‑six and raised the overall case‑hearing rate by about a third. Ninety percent of surveyed judges say the technology lets them use their time more effectively.\n\n## Nyaay AI and Other Pilot Projects\n\nAnother home‑grown effort, Nyaay AI (meaning “justice”), is being co‑created by PanScience Innovations and the Indian judiciary. It focuses on spotting filing errors, generating headnotes, translating documents across languages and analysing judgments. The country’s apex court is also partnering with institutions such as IIT‑Madras to pilot AI tools for legal research and summarisation.\n\n## Hurdles on the Road to Full Adoption\n\nDespite promising early results, experts warn that AI’s impact will be limited until India’s courts achieve robust digital infrastructure. Lawyer Nikhil Narendren of Trilegal points out that millions of records remain undigitised or are scattered across fragmented portals, making them hard for AI to access. He also raises concerns about data governance and the privacy of sensitive personal information.\n\nAdalat AI counters that it trains its own models on secure, encrypted data and does not rely on external providers. Nevertheless, both startups acknowledge that scaling up will require a concerted push to digitise archives, unify databases and establish clear data‑handling standards.\n\nIf the momentum continues, AI could become the “plumber” that fixes the clogged pipes of India’s justice system, turning endless queues into swifter, more transparent proceedings for millions of litigants.\n\n*Source: BBC News*",
+  "image": {
+    "url": "/images/ai-steps-into-india-s-courtrooms-to-tackle-50-million-case-backlog.jpg",
+    "alt": "Indian courtroom technology",
+    "credit": "qimono",
+    "creditUrl": "https://pixabay.com/photos/gavel-auction-law-hammer-symbol-2492011/",
+    "source": "Pixabay"
+  },
+  "video": null,
+  "sources": [
+    {
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
+    }
+  ]
+}
